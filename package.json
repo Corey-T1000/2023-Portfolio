@@ -9,18 +9,18 @@
     "clean": "git clean --interactive -dx --exclude .env.local --exclude \".env.*.local\" --exclude node_modules/ --exclude .husky/"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.0.1",
-    "@fontsource-variable/raleway": "^5.2.8",
+    "@astrojs/mdx": "^8.1.6",
+    "@fontsource-variable/raleway": "^5.3.0",
     "@splidejs/splide": "^4.1.4",
-    "@vercel/node": "^12.0.2",
-    "astro": "^7.3.2",
-    "autoprefixer": "^10.5.0",
-    "resend": "^6.26.0",
-    "sharp": "^0.35.4",
+    "@vercel/node": "^12.0.3",
+    "astro": "^7.4.14",
+    "autoprefixer": "^10.7.1",
+    "resend": "^6.41.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.19"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "@types/node": "18.16.19",
     "@typescript-eslint/eslint-plugin": "5.62.0",
     "@typescript-eslint/parser": "5.62.0",
